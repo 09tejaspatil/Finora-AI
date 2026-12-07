@@ -1,0 +1,11 @@
+{
+    "project": "Finora AI",
+    "total_questions": 20,
+    "successful_requests": 17,
+    "failed_requests": 3,
+    "answer_check_pass_rate": 70.0,
+    "routing_accuracy": 85.0,
+    "calculator_check_pass_rate": 100.0,
+    "rag_source_coverage": 54.55,
+    "average_response_time_seconds": 5.86
+}

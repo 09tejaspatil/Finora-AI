@@ -1,0 +1,140 @@
+[
+  {
+    "id": 1,
+    "category": "banking",
+    "question": "What is zero liability in unauthorized banking transactions?",
+    "expected_keywords": ["unauthorized", "liability"],
+    "expected_route": "rag"
+  },
+  {
+    "id": 2,
+    "category": "banking",
+    "question": "What should a customer do after an unauthorized bank transaction?",
+    "expected_keywords": ["report", "bank"],
+    "expected_route": "rag"
+  },
+  {
+    "id": 3,
+    "category": "banking",
+    "question": "What is the role of RBI in customer protection?",
+    "expected_keywords": ["customer", "protection"],
+    "expected_route": "rag"
+  },
+  {
+    "id": 4,
+    "category": "banking",
+    "question": "Explain customer liability in electronic banking fraud.",
+    "expected_keywords": ["customer", "liability"],
+    "expected_route": "rag"
+  },
+  {
+    "id": 5,
+    "category": "digital_payments",
+    "question": "What happens when a UPI transaction fails but money is deducted?",
+    "expected_keywords": ["refund", "transaction"],
+    "expected_route": "rag"
+  },
+  {
+    "id": 6,
+    "category": "digital_payments",
+    "question": "What is the compensation for delayed reversal of failed UPI transactions?",
+    "expected_keywords": ["compensation", "reversal"],
+    "expected_route": "rag"
+  },
+  {
+    "id": 7,
+    "category": "digital_payments",
+    "question": "What happens when an ATM transaction fails but the account is debited?",
+    "expected_keywords": ["ATM", "reversal"],
+    "expected_route": "rag"
+  },
+  {
+    "id": 8,
+    "category": "digital_payments",
+    "question": "How can customers report failed digital payment transactions?",
+    "expected_keywords": ["bank", "complaint"],
+    "expected_route": "rag"
+  },
+  {
+    "id": 9,
+    "category": "cyber_fraud",
+    "question": "What should I do if I become a victim of online financial fraud?",
+    "expected_keywords": ["report", "bank"],
+    "expected_route": "rag"
+  },
+  {
+    "id": 10,
+    "category": "cyber_fraud",
+    "question": "Should I share my OTP with someone claiming to be a bank employee?",
+    "expected_keywords": ["OTP", "never"],
+    "expected_route": "rag"
+  },
+  {
+    "id": 11,
+    "category": "cyber_fraud",
+    "question": "How can I protect myself from phishing attacks?",
+    "expected_keywords": ["links", "personal"],
+    "expected_route": "rag"
+  },
+  {
+    "id": 12,
+    "category": "calculator",
+    "question": "Calculate EMI for a loan of Rs 500000 at 9 percent annual interest for 5 years.",
+    "expected_value": 10379.18,
+    "expected_route": "calculator"
+  },
+  {
+    "id": 13,
+    "category": "calculator",
+    "question": "Calculate simple interest on Rs 10000 at 5 percent annually for 2 years.",
+    "expected_value": 1000,
+    "expected_route": "calculator"
+  },
+  {
+    "id": 14,
+    "category": "calculator",
+    "question": "Calculate compound interest on Rs 10000 at 10 percent for 2 years compounded annually.",
+    "expected_value": 2100,
+    "expected_route": "calculator"
+  },
+  {
+    "id": 15,
+    "category": "calculator",
+    "question": "Calculate EMI for Rs 50000 at 10 percent annual interest for 2 years.",
+    "expected_value": 2307.25,
+    "expected_route": "calculator"
+  },
+  {
+    "id": 16,
+    "category": "general_finance",
+    "question": "What is inflation?",
+    "expected_keywords": ["prices", "purchasing power"],
+    "expected_route": "gemini"
+  },
+  {
+    "id": 17,
+    "category": "general_finance",
+    "question": "What is compound interest?",
+    "expected_keywords": ["principal", "interest"],
+    "expected_route": "gemini"
+  },
+  {
+    "id": 18,
+    "category": "general_finance",
+    "question": "What is diversification in finance?",
+    "expected_keywords": ["risk", "investment"],
+    "expected_route": "gemini"
+  },
+  {
+    "id": 19,
+    "category": "out_of_scope",
+    "question": "Write a Python program to reverse a string.",
+    "expected_route": "out_of_scope"
+  },
+  {
+    "id": 20,
+    "category": "out_of_scope",
+    "question": "How to cook biryani?",
+    "expected_route": "out_of_scope"
+  }
+]
